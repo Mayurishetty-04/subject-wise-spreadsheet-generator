@@ -1,23 +1,30 @@
 # ======================
-# Node & React
+# Node & Dependencies
 # ======================
 node_modules/
+dist/
+dist-ssr/
+*.local
 
-# React build
-frontend/dist/
-frontend/dist-ssr/
+# ======================
+# Backend Temporary Files
+# ======================
+backend/uploads/*
+backend/output/*
+# Keep the directories but ignore contents
+!backend/uploads/.gitkeep
+!backend/output/.gitkeep
 
-# Backend generated files
-backend/uploads/
-backend/output/
-backend/node_modules/
-
-# Environment files
+# ======================
+# Environment & Secrets
+# ======================
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
 
-# Logs
+# ======================
+# Logs & Debugging
+# ======================
 logs
 *.log
 npm-debug.log*
@@ -25,10 +32,23 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# OS files
+# ======================
+# OS & System Files
+# ======================
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Editor settings
-.vscode/
+# ======================
+# IDE & Editor Settings
+# ======================
+.vs/
+.vscode/*
+!.vscode/extensions.json
 .idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
